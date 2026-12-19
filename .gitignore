@@ -1,0 +1,19 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+
+# Backend build artifacts
+backend/bin/
+backend/api
+backend/seed
+backend/*.exe
+
+# OS & editor
+.DS_Store
+Thumbs.db
